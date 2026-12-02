@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img width="100%" src="./assets/profile-banner.svg" alt="Mustafijul Islam Emon — Full-Stack Developer and CSE Student"/>
@@ -9,7 +8,7 @@
 <a href="https://www.linkedin.com/in/mustafijul-islam-emon/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="https://mustafijulemon.github.io/My_portfolio-main/">
+<a href="https://mustafijulemon-protfolio.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 <a href="https://github.com/mustafijulemon">
@@ -86,7 +85,7 @@ A healthcare-focused application project.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/mustafijulemon/My_portfolio-main">
+<a href="https://mustafijulemon-protfolio.vercel.app/">
 <img src="./assets/projects/portfolio.svg" width="100%" alt="Personal developer portfolio preview"/>
 </a>
 
@@ -94,9 +93,8 @@ A healthcare-focused application project.
 
 A personal website showcasing my projects, skills, and developer journey.
 
-`HTML` `CSS` `JavaScript`
-
-<a href="https://github.com/mustafijulemon/My_portfolio-main">↗ View source</a>
+<a href="https://mustafijulemon-protfolio.vercel.app/">↗ Live site</a> ·
+<a href="https://github.com/mustafijulemon/updated-Protfolio">View source</a>
 
 </td>
 <td width="50%" valign="top">
@@ -112,6 +110,43 @@ A command-line club management project built as a programming exercise.
 `C++` `Object-Oriented Programming`
 
 <a href="https://github.com/mustafijulemon/Club-Management-System-In-C">↗ View source</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏢 BUBTDC Website
+
+A website for the Debating Club of BUBT.
+
+<a href="https://bubtdc-website.vercel.app/">↗ Live site</a> ·
+<a href="https://github.com/mustafijulemon/BUBTDC-WEBSITE">View source</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 📚 Assignment-02: EdTech
+
+An educational technology project.
+
+<a href="https://assignment-02-edtech.vercel.app/">↗ Live site</a> ·
+<a href="https://github.com/mustafijulemon/Intern-Assignment/tree/main/Assignment-02-EdTech">View source</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🚗 Assignment-03: Genius Car
+
+A car-related web application project.
+
+<a href="https://assignment-03-genius-car.vercel.app/">↗ Live site</a> ·
+<a href="https://github.com/mustafijulemon/Intern-Assignment/tree/main/Assignment-03-Genius-Car">View source</a>
+
+</td>
+<td width="50%" valign="top">
 
 </td>
 </tr>
@@ -229,7 +264,6 @@ An academic research project exploring explainable machine learning techniques f
 - Tournament Director, 5th Inter Department Debate Competition 2026.
 - ICPC contest organizing volunteer (2025).
 
-
 ---
 
 ## 💡 Beyond Coding
@@ -255,7 +289,7 @@ I'm always open to connecting with developers, exchanging ideas, collaborating o
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://mustafijulemon.github.io/My_portfolio-main/">
+<a href="https://mustafijulemon-protfolio.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
